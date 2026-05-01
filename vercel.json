@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "vercel",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index" }
+  ],
+  "trailingSlash": false
+}
